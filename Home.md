@@ -19,9 +19,11 @@ NeatoDash Complete:
 ![NeatoDash](https://github.com/muniza/neatodash/blob/master/img/neatodash.png)
 
 Hacking the Serial Port:
+
 ![Serial](https://github.com/muniza/neatodash/blob/master/img/serial.jpg)
 
 Setting up a Test Environment:
+
 ![Test](https://github.com/muniza/neatodash/blob/master/img/setup.jpg)
 
 Analyzing the Results:
