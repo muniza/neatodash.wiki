@@ -1,6 +1,6 @@
 ***
 # About
-NeatoDash is a project that hacks the Neato XV11 to form an Autonomous Lidar Robotic Security System. In a controlled environment it can locate targets and intimidate them with a shiny rubber band gun. If that fails, then it will take them down. This was the final project for ESE350 - Embedded Systems - taught by Professor Rahul Mangharam. The assignment was to hack something and this is what we came up with.
+NeatoDash is a project that hacks the Neato XV-11 to form an Autonomous Lidar Robotic Security System. In a controlled environment it can locate targets and intimidate them with a shiny rubber band gun. If that fails, then it will take them down. This was the final project for ESE350 - Embedded Systems - taught by Professor Rahul Mangharam. The assignment was to hack something and this is what we came up with.
 
 ### Team Members
 * [Alfredo Muniz](http://muniza.github.io)
@@ -32,7 +32,22 @@ Analyzing the Results:
 ***
 # Technical Details
 
+System Overview:
+![system](https://github.com/muniza/neatodash/blob/master/img/system.png)
+
 The full details are covered in the [report](https://docs.google.com/uc?export=download&id=0B40uEpRzMnl5RGhGdjVqLXY3R2c) and the [project blog](http://neatodash.blogspot.com)
 
-hello
+Library used for wireless: [MRF24J40 library](http://mbed.org/users/mlab4/code/ESE350-Whack-a-Mole/)
 
+Library used for serial: [MODSERIAL library](http://mbed.org/cookbook/MODSERIAL)
+
+GoalieMode enables the neato to block a soccer ball in a parallel alley
+
+ReceiverModeRX is to be used with ReceiverModeTX to control neato using
+the MRF24J40 wireless modules
+
+StalkerMode is to track objects or person in an alley and basically run
+into them one after the other.
+
+The code requires communication with the internal serial port of the neato
+which requires the user to chmod 777 the outside serial port
