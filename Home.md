@@ -1,0 +1,16 @@
+***
+# About
+NeatoDash is a project that hacks the Neato XV11 to form an Autonomous Lidar Robotic Security System. In a controlled environment it can locate targets and intimidate them with a shiny rubber band gun. If that fails, then it will take them down. This was the final project for ESE350 - Embedded Systems - taught by Professor Rahul Mangharam. The assignment was to hack and this is what we came up with
+
+### Team Members
+* [Alfredo Muniz](http://muniza.github.io)
+* Vijay Govindarajan
+
+***
+# Gallery
+
+Video Demonstration (Click Image) 
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=C4zP0aUcJtM
+" target="_blank"><img src="http://img.youtube.com/vi/j2Ao39SXSI4/0.jpg" 
+alt="Click for Video" width="720" height="540" border="10" /></a>
