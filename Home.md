@@ -15,13 +15,17 @@ Video Demonstration (Click Image)
 " target="_blank"><img src="http://img.youtube.com/vi/j2Ao39SXSI4/0.jpg" 
 alt="Click for Video" width="720" height="540" border="10" /></a>
 
-NeatoDash Complete:![NeatoDash](https://github.com/muniza/neatodash/blob/master/img/neatodash.png)
+NeatoDash Complete:
+![NeatoDash](https://github.com/muniza/neatodash/blob/master/img/neatodash.png)
 
-Hacking the Serial Port:![Serial](https://github.com/muniza/neatodash/blob/master/img/serial.jpg)
+Hacking the Serial Port:
+![Serial](https://github.com/muniza/neatodash/blob/master/img/serial.jpg)
 
-Setting up a Test Environment:![Test](https://github.com/muniza/neatodash/blob/master/img/setup.jpg)
+Setting up a Test Environment:
+![Test](https://github.com/muniza/neatodash/blob/master/img/setup.jpg)
 
-Analyzing the Results:![Results](https://github.com/muniza/neatodash/blob/master/img/sensing.png)
+Analyzing the Results:
+![Results](https://github.com/muniza/neatodash/blob/master/img/sensing.png)
 
 ***
 # Technical Details
