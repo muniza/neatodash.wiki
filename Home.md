@@ -31,3 +31,8 @@ Analyzing the Results:
 
 ***
 # Technical Details
+
+The full details are covered in the [report](https://docs.google.com/uc?export=download&id=0B40uEpRzMnl5RGhGdjVqLXY3R2c) and the [project blog](http://neatodash.blogspot.com)
+
+hello
+
