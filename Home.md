@@ -1,6 +1,6 @@
 ***
 # About
-NeatoDash is a project that hacks the Neato XV-11 to form an Autonomous Lidar Robotic Security System. In a controlled environment it can locate targets and intimidate them with a shiny rubber band gun. If that fails, then it will take them down. This was the final project for ESE350 - Embedded Systems - taught by Professor Rahul Mangharam. The assignment was to hack something and this is what we came up with.
+NeatoDash is a project that hacks the Neato XV-11 to form an Autonomous Lidar Robotic Security System. Although its original function was to be a goalie in a robot soccer tournament, we learned that the serial communication of the Neato is far too slow to process the commands. In a controlled environment it can locate targets and intimidate them with a shiny rubber band gun. If that fails, then it will take them down. This was the final project for ESE350 - Embedded Systems - taught by Professor Rahul Mangharam. The assignment was to hack something and this is what we came up with.
 
 ### Team Members
 * [Alfredo Muniz](http://muniza.github.io)
@@ -11,7 +11,7 @@ NeatoDash is a project that hacks the Neato XV-11 to form an Autonomous Lidar Ro
 
 Video Demonstration (Click Image) 
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=C4zP0aUcJtM
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=j2Ao39SXSI4
 " target="_blank"><img src="http://img.youtube.com/vi/j2Ao39SXSI4/0.jpg" 
 alt="Click for Video" width="720" height="540" border="10" /></a>
 
@@ -37,17 +37,8 @@ System Overview:
 
 The full details are covered in the [report](https://docs.google.com/uc?export=download&id=0B40uEpRzMnl5RGhGdjVqLXY3R2c) and the [project blog](http://neatodash.blogspot.com)
 
-Library used for wireless: [MRF24J40 library](http://mbed.org/users/mlab4/code/ESE350-Whack-a-Mole/)
+The code requires communication with the internal serial port of the neato which requires the user to chmod 777 the outside serial port using a laptop
 
-Library used for serial: [MODSERIAL library](http://mbed.org/cookbook/MODSERIAL)
+### Programming the Microcontrollers
 
-GoalieMode enables the neato to block a soccer ball in a parallel alley
-
-ReceiverModeRX is to be used with ReceiverModeTX to control neato using
-the MRF24J40 wireless modules
-
-StalkerMode is to track objects or person in an alley and basically run
-into them one after the other.
-
-The code requires communication with the internal serial port of the neato
-which requires the user to chmod 777 the outside serial port
+The [MBED NXP LPC1768](http://developer.mbed.org/platforms/mbed-LPC1768/) has a built in usb drag and drop programmer that runs binary files compiled using the [MBED online compiler](https://developer.mbed.org/compiler/). To program first upload the code to the online IDE and import the [MRF24J40 library](http://mbed.org/users/mlab4/code/ESE350-Whack-a-Mole/) and the [MODSERIAL library](http://mbed.org/cookbook/MODSERIAL) then compile and drag the produced binary into the microcontrollers root folder. 
